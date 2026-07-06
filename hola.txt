@@ -1,2 +1,2 @@
 Hola Git
-How is everyone?
+¿Cómo están todos?
